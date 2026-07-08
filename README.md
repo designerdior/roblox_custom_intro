@@ -22,7 +22,7 @@ Verwendete Technologien:
 - ReplicatedFirst
 - ContentProvider
 
-Projektziel::
+Projektziel:
 Das Ziel dieses Projekts war die Entwicklung eines modernen und immersiven Ladebildschirms, der den ersten Eindruck eines Roblox-Spiels deutlich verbessert. 
 Neben der optischen Gestaltung wurde besonderer Wert auf Performance, Benutzerfreundlichkeit und saubere Animationen gelegt.
 Das Projekt diente außerdem dazu, meine Kenntnisse in der Roblox-UI-Entwicklung, Animation und Client-seitigen Programmierung weiter auszubauen.
